@@ -70,8 +70,8 @@ export default function Home() {
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
               Olá, sou o <span className="text-emerald-500">Gabriel Borba</span>
             </h1>
-            <p className="text-xl md:text-2xl text-zinc-400 mb-8">
-              Desenvolvedor Full Stack especializado em criar experiências digitais excepcionais
+            <p className="mb-8 text-justify text-lg leading-relaxed text-zinc-400 md:text-xl md:leading-relaxed">
+              Desenvolvo sistemas web e bots de automação. Meus projetos incluem uma agenda para um estúdio de unhas, um bot de alertas para Discord e um sistema de controle de estoque.
             </p>
             <div className="flex flex-wrap gap-4">
               <button
@@ -101,14 +101,7 @@ export default function Home() {
 
       {/* Projects Section */}
       <section id="projects" className="py-20 bg-zinc-950 relative">
-        {/* Code Background for Projects Section */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
-          <img
-            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1702823605654-YtsTdCGgU15wNd8GJu0jlLYDTyWL6d.jpeg"
-            alt="Code background"
-            className="w-full h-full object-cover opacity-20"
-          />
-        </div>
+        
         <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl font-bold mb-2">Projetos</h2>
           <p className="text-zinc-400 mb-12 max-w-2xl">
@@ -118,48 +111,25 @@ export default function Home() {
           <ProjectCarousel
             projects={[
               {
-                title: "Portfolio Website",
-                description:
-                  "Site de portfólio minimalista e responsivo para designers e desenvolvedores.",
-                image: "/portfolio.png?height=400&width=600&rounded=true",
-                tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Radix UI", "Zod"],
-                githubUrl: "https://github.com/Dev-Borba/gbportfolio",
-                demoUrl: "https://gbportfolio-beige.vercel.app/",
+                title: "Jessica Carvalho Nail Design",
+                description: "A cliente escolhe um serviço e solicita um horário. A equipe acompanha e confirma os pedidos pelo painel.",
+                image: "/jessica-nail-design.png",
+                tags: ["Next.js", "TypeScript", "Supabase"],
+                githubUrl: "https://github.com/Dev-Borba/jessica-carvalho-nail-studio",
               },
               {
-                title: "GB Finance Dashboard",
-                description:
-                  "Um dashboard moderno e intuitivo para gerenciamento de finanças pessoais, desenvolvido com Next.js e Tailwind CSS.",
-                image: "/gb-finance-dashboard.png?height=400&width=600",
-                tags: ["Next.js", "React", "Tailwind CSS", "TypeScript", "Shadcn UI", "Recharts"],
-                githubUrl: "https://github.com/Dev-Borba/gb-finance-dashboard",
-                demoUrl: "https://gb-finance-dashboard-gamma.vercel.app/",
+                title: "SpacePonies",
+                description: "Bot de Discord que reúne os eventos do AION 2 em um painel e avisa a guilda antes de cada evento.",
+                cover: "discord",
+                tags: ["Node.js", "PostgreSQL", "Docker"],
+                githubUrl: "https://github.com/Dev-Borba/aion2-spaceponies",
               },
               {
-                title: "Test",
-                description: "Site de portfólio minimalista e responsivo para designers e desenvolvedores.",
-                image: "/placeholder.svg?height=400&width=600",
-                tags: ["Next.js", "Tailwind CSS", "Framer Motion"],
-                githubUrl: "",
-                demoUrl: "",
-              },
-              {
-                title: "AI Chat Application",
-                description:
-                  "Aplicação de chat em tempo real com recursos de IA para respostas automáticas e análise de sentimentos.",
-                image: "/placeholder.svg?height=400&width=600",
-                tags: ["React", "OpenAI", "Socket.io", "Express"],
-                githubUrl: "",
-                demoUrl: "",
-              },
-              {
-                title: "Social Media Dashboard",
-                description:
-                  "Dashboard para análise e gerenciamento de redes sociais com visualizações de dados em tempo real.",
-                image: "/placeholder.svg?height=400&width=600",
-                tags: ["React", "D3.js", "Node.js", "PostgreSQL"],
-                githubUrl: "",
-                demoUrl: "",
+                title: "Controle de Estoque",
+                description: "Sistema para cadastrar produtos, registrar entradas e saídas e consultar o saldo disponível.",
+                cover: "estoque",
+                tags: ["Python", "Django"],
+                githubUrl: "https://github.com/Dev-Borba/controle-estoque",
               },
             ]}
           />
